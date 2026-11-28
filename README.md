@@ -1,11 +1,12 @@
 ## Chaty
 
-- [Perplexity](https://www.perplexity.ai/)
-- [Gemini](https://gemini.google.com/app)
-- [Claude](https://claude.ai/new)
-- [Grok](https://grok.com/)
-- [Kimi](https://www.kimi.com/)
-- [Deepseek](https://chat.deepseek.com/)
+- [Perplexity](https://www.perplexity.ai/) - do szybkiego wyszukiwania informacji w internecie
+- [Gemini](https://gemini.google.com/app) - do prostych tematów i obecnie najlepsze generowanie grafiki
+- [Claude](https://claude.ai/new) - do trudnych tematów i projektów (z mozliwoscia ustawienia poziomu myslenia)
+- [Meta](https://meta.ai/) - do zdobywania informacji z internetu i prostych zadań (możliwość włączenia myślenia)
+- [Grok](https://grok.com/) - do prostych tematów (używać gdy wyczerpie sie limity w innych czatach)
+- [Kimi](https://www.kimi.com/) - do prostych tematów (używać gdy wyczerpie sie limity w innych czatach)
+- [Deepseek](https://chat.deepseek.com/) - do prostych tematów (używać gdy wyczerpie sie limity w innych czatach)
 
 ## Planowanie & Zarządzanie
 
